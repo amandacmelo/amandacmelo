@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="stacks.svg" width="100%" alt="Front-end: TypeScript, React. Back-end: C#, .NET, Node.js, NestJS, Java, C. Data and Databases: Python, Pandas, scikit-learn, SQL Server, PostgreSQL, Redis. Tools: Git, Docker, Azure DevOps, Figma." />
+  <img src="stacks.svg" width="70%" alt="Front-end: TypeScript, React. Back-end: C#, .NET, Node.js, NestJS, Java, C. Data and Databases: Python, Pandas, scikit-learn, SQL Server, PostgreSQL, Redis. Tools: Git, Docker, Azure DevOps, Figma." />
 </p>
 
 <p align="center">
