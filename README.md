@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  🎓 Computer Science graduate | UFV<br>
-  📊 Master's student, Data Science research | UFV<br>
+  🎓 Computer Science Graduate | UFV<br>
+  📊 Master's Student, Data Science Research | UFV<br>
   📍 Minas Gerais, Brazil
 </p>
 
@@ -14,7 +14,9 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amandacmelo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:euamandacmelo@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge" alt="Email" /></a>
 </p>
+
 
 <h3 align="center">Languages and Tools</h3>
 
